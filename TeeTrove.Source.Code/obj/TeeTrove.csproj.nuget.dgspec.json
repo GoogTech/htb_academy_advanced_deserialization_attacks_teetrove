@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/hackhuang/Desktop/HackTheBox/Testing/Advanced_Deserialization_Attacks/Identifying_Deserialization_Vulnerabilities/htb_academy_advanced_deserialization_attacks_teetrove/TeeTrove.Source.Code/TeeTrove.csproj": {}
+  },
+  "projects": {
+    "/Users/hackhuang/Desktop/HackTheBox/Testing/Advanced_Deserialization_Attacks/Identifying_Deserialization_Vulnerabilities/htb_academy_advanced_deserialization_attacks_teetrove/TeeTrove.Source.Code/TeeTrove.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/hackhuang/Desktop/HackTheBox/Testing/Advanced_Deserialization_Attacks/Identifying_Deserialization_Vulnerabilities/htb_academy_advanced_deserialization_attacks_teetrove/TeeTrove.Source.Code/TeeTrove.csproj",
+        "projectName": "TeeTrove",
+        "projectPath": "/Users/hackhuang/Desktop/HackTheBox/Testing/Advanced_Deserialization_Attacks/Identifying_Deserialization_Vulnerabilities/htb_academy_advanced_deserialization_attacks_teetrove/TeeTrove.Source.Code/TeeTrove.csproj",
+        "packagesPath": "/Users/hackhuang/.nuget/packages/",
+        "outputPath": "/Users/hackhuang/Desktop/HackTheBox/Testing/Advanced_Deserialization_Attacks/Identifying_Deserialization_Vulnerabilities/htb_academy_advanced_deserialization_attacks_teetrove/TeeTrove.Source.Code/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/hackhuang/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net472"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net472": {
+            "targetAlias": "net472",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net472": {
+          "targetAlias": "net472",
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )",
+              "autoReferenced": true
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.101/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

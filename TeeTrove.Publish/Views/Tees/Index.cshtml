@@ -1,0 +1,48 @@
+﻿@{
+    ViewBag.Title = "My Tees";
+}
+
+<div class="container">
+    <!--List my Tees (Button to export)-->
+    @if (ViewBag.Tees != null)
+    {
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th scope="col">Tee ID</th>
+                    <th scope="col">Title</th>
+                    <th scope="col">ImagePath</th>
+                    <th scope="col">Price</th>
+                    <th scope="col">Export to XML</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var tee in ViewBag.Tees as IEnumerable<TeeTrove.Models.Tee>)
+                {
+                    <tr>
+                        <th scope="row">@tee.Id</th>
+                        <td>@tee.Title</td>
+                        <td>@tee.ImagePath</td>
+                        <td>@tee.Price</td>
+                        <td><a class="btn btn-primary" href="@Url.Action("Export", "Tees")/@tee.Id">Export</a></td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+
+    <!--Create new Tee-->
+    <hr />
+    <a class="btn btn-primary" href="@Url.Action("New", "Tees")">Create New Tee</a>
+
+    <!--[Field + Button to import a new tee]-->
+    <hr />
+    <form action="@Url.Action("Import","Tees")" method="POST">
+        <div class="mb-3">
+            <label for="xmlInput" class="form-label"><b>Import Tee from XML</b></label>
+            <textarea class="form-control" name="xml" placeholder="XML"></textarea>
+            <input type="hidden" name="type" value="TeeTrove.Models.Tee"/>
+        </div>
+        <button type="submit" class="btn btn-primary">Import</button>
+    </form>
+</div>

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "1H/5Ec8JU8s=",
+  "success": true,
+  "projectFilePath": "/Users/hackhuang/Desktop/HackTheBox/Testing/Advanced_Deserialization_Attacks/Identifying_Deserialization_Vulnerabilities/htb_academy_advanced_deserialization_attacks_teetrove/TeeTrove.Source.Code/TeeTrove.csproj",
+  "expectedPackageFiles": [
+    "/Users/hackhuang/.nuget/packages/microsoft.netframework.referenceassemblies/1.0.3/microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "/Users/hackhuang/.nuget/packages/microsoft.netframework.referenceassemblies.net472/1.0.3/microsoft.netframework.referenceassemblies.net472.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

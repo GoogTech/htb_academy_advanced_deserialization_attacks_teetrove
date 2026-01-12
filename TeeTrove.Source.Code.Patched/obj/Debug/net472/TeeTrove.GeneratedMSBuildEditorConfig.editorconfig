@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = 
+build_property.ProjectDir = /Users/hackhuang/Desktop/HackTheBox/Testing/Advanced_Deserialization_Attacks/Exploiting_Deserialization_Vulnerabilities/Preventing_Deserialization_Vulnerabilities/TeeTrove.Source.Code.Patched/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 

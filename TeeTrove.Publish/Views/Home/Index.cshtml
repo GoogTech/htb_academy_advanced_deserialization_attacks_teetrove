@@ -1,0 +1,24 @@
+﻿@{
+    ViewBag.Title = "Welcome to TeeTrove!";
+}
+
+<div class="container">
+    <div class="row row-cols-1 row-cols-md-4 g-4">
+        @foreach (var tee in ViewBag.Tees as IEnumerable<TeeTrove.Models.Tee>)
+        {
+            <div class="col">
+                <div class="card" style="width: 18rem;">
+                    <img src="@tee.ImagePath" class="card-img-top">
+                    <div class="card-body">
+                        <p class="card-text">
+                            <b>@tee.Title</b><br>
+                            €@tee.Price
+                        </p>
+                        <button type="button" class="btn btn-secondary btn-sm"><i class="fa-solid fa-eye"></i> View</button>
+                        <button type="button" class="btn btn-primary btn-sm"><i class="fa-solid fa-cart-shopping"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
